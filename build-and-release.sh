@@ -1,9 +1,18 @@
 #!/bin/bash
 
-SHADE_COMPILER=/tmp/glslang/build/StandAlone/glslangValidator
+SHADE_COMPILER=deps/glslang/build/StandAlone/glslangValidator
 SHADE_DIR=build/dreambox/content/shaders
 
 set -e
+
+pushd deps/glslang
+./update_glslang_sources.py
+mkdir -p build
+cd build
+cmake .. -DCMAKE_BUILD_TYPE=Release
+make
+popd
+
 cmake -S deps/SDL -B build -DCMAKE_BUILD_TYPE=Release \
 -DSDL_SHARED=ON -DSDL_STATIC=OFF -DSDL_TESTS=OFF DSDL_TEST_LIBRARY=OFF
 
