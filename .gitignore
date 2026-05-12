@@ -6,3 +6,5 @@ src/imgui.ini
 *.speedscope.json
 *.user
 **/.idea
+build
+build/imgui.ini

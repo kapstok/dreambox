@@ -16,13 +16,13 @@
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <TargetFramework>net9.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <PublishAot>true</PublishAot>
     <InvariantGlobalization>true</InvariantGlobalization>
-    <ApplicationIcon>icon.ico</ApplicationIcon>
+    <!--ApplicationIcon>icon.ico</ApplicationIcon-->
   </PropertyGroup>
 
   <PropertyGroup>
